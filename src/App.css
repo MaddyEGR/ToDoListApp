@@ -1,38 +1,123 @@
-.App {
+/* Reset básico */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #17ac53df, #64b5f6);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 420px;
+  margin: 20px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Títulos */
+h1 {
   text-align: center;
+  color: #16d3d3bd;
+  margin-bottom: 10px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h3 {
+  margin-top: 20px;
+  color: #333;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Textos */
+p {
+  margin: 5px 0;
+  color: #0a0a0a;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* Inputs */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #a32b2b;
+  font-size: 16px;
+}
+
+textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+/* Botón principal */
+button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  background: linear-gradient(135deg, #17ac53df, #42a5f5);
   color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  opacity: 0.9;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+/* Tareas */
+.task {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  border-left: 5px solid #1976d2;
+}
+
+.task.completed {
+  background: #e8f5e9;
+  border-left-color: #2e7d32;
+  text-decoration: line-through;
+}
+
+/* Detalle */
+.detail {
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+/* Separador */
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 20px 0;
+}
+
+/* drodwn */
+select.select-placeholder {
+  color: #999;
+}
+
+select option {
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .container {
+    margin: 10px;
+    padding: 15px;
   }
 }
